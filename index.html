@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // 在页面加载前立即设置主题，防止闪烁
+      (function() {
+        const theme = localStorage.getItem('theme') || 
+          (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      })();
+    </script>
+    
+    <!-- SEO Meta Tags -->
+    <title>Tailwind CSS 速查表 - 最全的 Tailwind 类名参考手册</title>
+    <meta name="description" content="Tailwind CSS 速查表，包含布局、排版、颜色、间距、效果等所有常用类名，支持实时预览和快速复制。开发者必备的 Tailwind 参考工具。" />
+    <meta name="keywords" content="Tailwind CSS, 速查表, CSS 框架, 前端开发, 样式参考, Tailwind 类名" />
+    <meta name="author" content="Tailwind Cheatsheet" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tailwind-cheatsheet.vercel.app/" />
+    <meta property="og:title" content="Tailwind CSS 速查表 - 最全的 Tailwind 类名参考手册" />
+    <meta property="og:description" content="Tailwind CSS 速查表，包含布局、排版、颜色、间距、效果等所有常用类名，支持实时预览和快速复制。" />
+    <meta property="og:image" content="https://tailwind-cheatsheet.vercel.app/og-image.png" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://tailwind-cheatsheet.vercel.app/" />
+    <meta property="twitter:title" content="Tailwind CSS 速查表 - 最全的 Tailwind 类名参考手册" />
+    <meta property="twitter:description" content="Tailwind CSS 速查表，包含布局、排版、颜色、间距、效果等所有常用类名，支持实时预览和快速复制。" />
+    <meta property="twitter:image" content="https://tailwind-cheatsheet.vercel.app/og-image.png" />
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="color-scheme" content="light dark" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
